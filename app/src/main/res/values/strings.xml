@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">AuthApp</string>
+    <string name="username_hint">Username</string>
+    <string name="password_hint">Password</string>
+    <string name="password_confirm_hint">Password Confirmation</string>
+    <string name="register_button">Daftar</string>
+    <string name="login_text">Sudah punya akun? Login disini.</string>
+</resources>
